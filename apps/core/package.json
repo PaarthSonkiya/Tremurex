@@ -12,7 +12,7 @@
   "dependencies": {
     "@fastify/cors": "^11.2.0",
     "@modelcontextprotocol/sdk": "^1.29.0",
-    "@slack/web-api": "^7.17.0",
+    "@slack/web-api": "^7.18.0",
     "@tremurex/shared": "workspace:*",
     "bullmq": "^5.78.0",
     "drizzle-orm": "^0.45.2",
