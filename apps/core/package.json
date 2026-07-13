@@ -10,7 +10,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@fastify/cors": "^11.2.0",
+    "@fastify/cors": "^11.3.0",
     "@modelcontextprotocol/sdk": "^1.29.0",
     "@slack/web-api": "^7.17.0",
     "@tremurex/shared": "workspace:*",
